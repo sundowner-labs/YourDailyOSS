@@ -1,0 +1,22 @@
+{
+  "mastodon": "A shell framework just crossed 329K stars and it's not slowing down—329K total, 819 today alone.\n\n• Claude just got a red-team weapon: 85 attack skills + vulnerability patterns that actually work.\n• The methodology that made 329K devs stop looking for the next framework. This is it.\n• Every CLI tool on your machine suddenly becomes an AI-native agent. No rewrite needed.\n• Train a 64M LLM from scratch in 120 minutes. Local, owned, actually possible.\n• Cursor's plugin ecosyste…",
+  "bluesky": "A shell framework just crossed 329K stars and it's not slowing down—329K total, 819 today alone.\nWhich one are you spinning up first—the red-team arsenal or your own LLM?",
+  "tagline": "Five repos redefining what AI dev tooling can do",
+  "cta_headline": "Get tomorrow's repos before anyone else",
+  "cta_subtext": "New trends hit your feed daily—catch the momentum shifts before they're everywhere.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A shell framework just crossed 329K stars and it's not slowing down—329K total, 819 today alone.",
+    "repo_lines": [
+      "Claude just got a red-team weapon: 85 attack skills + vulnerability patterns that actually work.",
+      "The methodology that made 329K devs stop looking for the next framework. This is it.",
+      "Every CLI tool on your machine suddenly becomes an AI-native agent. No rewrite needed.",
+      "Train a 64M LLM from scratch in 120 minutes. Local, owned, actually possible.",
+      "Cursor's plugin ecosystem is open. Build the IDE extensions everyone's been waiting for."
+    ],
+    "closing_question": "Which one are you spinning up first—the red-team arsenal or your own LLM?",
+    "tagline": "Five repos redefining what AI dev tooling can do",
+    "cta_headline": "Get tomorrow's repos before anyone else",
+    "cta_subtext": "New trends hit your feed daily—catch the momentum shifts before they're everywhere."
+  }
+}
