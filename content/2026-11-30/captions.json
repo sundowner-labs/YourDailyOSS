@@ -1,0 +1,22 @@
+{
+  "mastodon": "A shell repo just crossed 329k stars—and it's not what you think it is.\n\n• Claude weaponized: 681 exploit patterns in one prompt-stacking bundle\n• The methodology that actually ships—agentic dev workflows that stick\n• Every CLI tool becomes an agent. Every agent becomes multiplied.\n• Pretrain a full LLM yourself in 120 minutes, no GPU farm required\n• Build Cursor superpowers without touching the core—extend, don't fork\n\nWhich one are you spinning up first—the red-team arsena…",
+  "bluesky": "A shell repo just crossed 329k stars—and it's not what you think it is.\nWhich one are you spinning up first—the red-team arsenal or the 2-hour LLM?",
+  "tagline": "Five repos. One day. Zero guardrails.",
+  "cta_headline": "Don't miss tomorrow's bets",
+  "cta_subtext": "GitHub Trending lands here first—catch emerging tools before they're everywhere.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A shell repo just crossed 329k stars—and it's not what you think it is.",
+    "repo_lines": [
+      "Claude weaponized: 681 exploit patterns in one prompt-stacking bundle",
+      "The methodology that actually ships—agentic dev workflows that stick",
+      "Every CLI tool becomes an agent. Every agent becomes multiplied.",
+      "Pretrain a full LLM yourself in 120 minutes, no GPU farm required",
+      "Build Cursor superpowers without touching the core—extend, don't fork"
+    ],
+    "closing_question": "Which one are you spinning up first—the red-team arsenal or the 2-hour LLM?",
+    "tagline": "Five repos. One day. Zero guardrails.",
+    "cta_headline": "Don't miss tomorrow's bets",
+    "cta_subtext": "GitHub Trending lands here first—catch emerging tools before they're everywhere."
+  }
+}
