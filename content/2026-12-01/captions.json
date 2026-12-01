@@ -1,0 +1,22 @@
+{
+  "mastodon": "331K stars: a shell framework that's quietly becoming the standard for agentic development.\n\n• Claude just got 85 red-team skills—automate your entire security audit\n• The methodology that actually ships working AI agents (not vaporware)\n• Turn any legacy software into an AI-native CLI in minutes, not months\n• Pretrain a production LLM yourself in 2 hours for $20—no GPU farm needed\n• Cursor plugins are finally open: build your IDE superpowers now\n\nWhich one are you spinning…",
+  "bluesky": "331K stars: a shell framework that's quietly becoming the standard for agentic development.\nWhich one are you spinning up first—the red-team arsenal or your own LLM?",
+  "tagline": "Five repos rewriting how AI actually ships",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "We surface the repos changing development before they hit mainstream hype.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "331K stars: a shell framework that's quietly becoming the standard for agentic development.",
+    "repo_lines": [
+      "Claude just got 85 red-team skills—automate your entire security audit",
+      "The methodology that actually ships working AI agents (not vaporware)",
+      "Turn any legacy software into an AI-native CLI in minutes, not months",
+      "Pretrain a production LLM yourself in 2 hours for $20—no GPU farm needed",
+      "Cursor plugins are finally open: build your IDE superpowers now"
+    ],
+    "closing_question": "Which one are you spinning up first—the red-team arsenal or your own LLM?",
+    "tagline": "Five repos rewriting how AI actually ships",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "We surface the repos changing development before they hit mainstream hype."
+  }
+}
