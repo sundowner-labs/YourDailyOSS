@@ -1,0 +1,22 @@
+{
+  "mastodon": "331K stars for a framework that actually ships—obra/superpowers just became the internet's favorite dev methodology.\n\n• Claude hunting 681 vulnerability patterns so you don't have to find them yourself.\n• The agentic playbook that's winning—331K stars isn't a fluke.\n• Every CLI tool on your system just got an agent interface. Everything.\n• Trained a production LLM in 120 minutes. No BS, no $10K GPU bill.\n• Build Cursor extensions without guessing the spec—official plugins, d…",
+  "bluesky": "331K stars for a framework that actually ships—obra/superpowers just became the internet's favorite dev methodology.\nWhich one are you spinning up first?",
+  "tagline": "Five repos redefining how code actually gets built",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "New trending repos hit your feed daily—catch the ones shipping before HN does.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "331K stars for a framework that actually ships—obra/superpowers just became the internet's favorite dev methodology.",
+    "repo_lines": [
+      "Claude hunting 681 vulnerability patterns so you don't have to find them yourself.",
+      "The agentic playbook that's winning—331K stars isn't a fluke.",
+      "Every CLI tool on your system just got an agent interface. Everything.",
+      "Trained a production LLM in 120 minutes. No BS, no $10K GPU bill.",
+      "Build Cursor extensions without guessing the spec—official plugins, done right."
+    ],
+    "closing_question": "Which one are you spinning up first?",
+    "tagline": "Five repos redefining how code actually gets built",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "New trending repos hit your feed daily—catch the ones shipping before HN does."
+  }
+}
