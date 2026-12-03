@@ -1,0 +1,22 @@
+{
+  "mastodon": "332K stars and counting: the agentic framework that's quietly redefining how software actually gets built.\n\n• Claude's red-team playbook: 681 attack patterns so you find bugs before the bad guys do.\n• The methodology that actually ships—not another framework that collects dust.\n• Every CLI on Earth just became agent-native. Your tools are about to level up.\n• Build a production LLM in 120 minutes. No billion-dollar GPU cluster required.\n• Extend Cursor's AI superpowers with…",
+  "bluesky": "332K stars and counting: the agentic framework that's quietly redefining how software actually gets built.\nWhich one are you forking first—the red-teamer or the builder?",
+  "tagline": "Five repos rewriting what's possible today",
+  "cta_headline": "Don't miss the next wave",
+  "cta_subtext": "New trending repos hit your feed every morning before they hit Hacker News.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "332K stars and counting: the agentic framework that's quietly redefining how software actually gets built.",
+    "repo_lines": [
+      "Claude's red-team playbook: 681 attack patterns so you find bugs before the bad guys do.",
+      "The methodology that actually ships—not another framework that collects dust.",
+      "Every CLI on Earth just became agent-native. Your tools are about to level up.",
+      "Build a production LLM in 120 minutes. No billion-dollar GPU cluster required.",
+      "Extend Cursor's AI superpowers with community plugins. Customization that doesn't suck."
+    ],
+    "closing_question": "Which one are you forking first—the red-teamer or the builder?",
+    "tagline": "Five repos rewriting what's possible today",
+    "cta_headline": "Don't miss the next wave",
+    "cta_subtext": "New trending repos hit your feed every morning before they hit Hacker News."
+  }
+}
