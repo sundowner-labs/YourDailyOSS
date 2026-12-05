@@ -1,0 +1,22 @@
+{
+  "mastodon": "A shell script collection just gained 694 stars in a single day—and it's literally how real engineers actually work.\n\n• Your .bashrc just became a career move. Agent patterns the pros actually use.\n• The longest-standing financial network ever. Still winning on fundamentals.\n• UI generation just got a standard. No more framework roulette with AI.\n• Workers that actually think. The automation layer that makes sense.\n• Free CS degree in Portuguese. Full curriculum, zero gateke…",
+  "bluesky": "A shell script collection just gained 694 stars in a single day—and it's literally how real engineers actually work.\nWhich one are you forking tonight?",
+  "tagline": "Five repos rewriting how work actually gets done",
+  "cta_headline": "Get tomorrow's movers today",
+  "cta_subtext": "GitHub Trending lands in your feed before the hype cycle. Stars, language, impact—no noise.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A shell script collection just gained 694 stars in a single day—and it's literally how real engineers actually work.",
+    "repo_lines": [
+      "Your .bashrc just became a career move. Agent patterns the pros actually use.",
+      "The longest-standing financial network ever. Still winning on fundamentals.",
+      "UI generation just got a standard. No more framework roulette with AI.",
+      "Workers that actually think. The automation layer that makes sense.",
+      "Free CS degree in Portuguese. Full curriculum, zero gatekeeping."
+    ],
+    "closing_question": "Which one are you forking tonight?",
+    "tagline": "Five repos rewriting how work actually gets done",
+    "cta_headline": "Get tomorrow's movers today",
+    "cta_subtext": "GitHub Trending lands in your feed before the hype cycle. Stars, language, impact—no noise."
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 339566,
+    "stars_today": 694,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "full_name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars": 91039,
+    "stars_today": 49,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "full_name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 17221,
+    "stars_today": 231,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "full_name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": 20427,
+    "stars_today": 297,
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "full_name": "Universidade-Livre/ciencia-da-computacao",
+    "description": "\ud83c\udf93 Um caminho para a educa\u00e7\u00e3o autodidata em Ci\u00eancia da Computa\u00e7\u00e3o!",
+    "language": null,
+    "stars": 21315,
+    "stars_today": 59,
+    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  }
+]
