@@ -1,0 +1,22 @@
+{
+  "mastodon": "Matt Pocock's engineering skills repo hit +1,125 stars in one day—here's what else is trending.\n\n• Secrets management that actually scales. No more .env files in Discord.\n• Run full LLM inference on your Mac without leaving the menu bar.\n• Fine-tune and deploy everything from DeepSeek to FLUX without leaving your machine.\n• Real-world engineering patterns straight from someone who ships at scale.\n• Bitcoin's ledger just crossed 91K stars—the longest-running open-source proje…",
+  "bluesky": "Matt Pocock's engineering skills repo hit +1,125 stars in one day—here's what else is trending.\nWhich of these are you spinning up first—the AI stack or the ops toolkit?",
+  "tagline": "Five repos reshaping how devs ship, secure, and scale",
+  "cta_headline": "Get trending repos before your team",
+  "cta_subtext": "New repos every morning with the context you actually need to decide what's worth your time.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Matt Pocock's engineering skills repo hit +1,125 stars in one day—here's what else is trending.",
+    "repo_lines": [
+      "Secrets management that actually scales. No more .env files in Discord.",
+      "Run full LLM inference on your Mac without leaving the menu bar.",
+      "Fine-tune and deploy everything from DeepSeek to FLUX without leaving your machine.",
+      "Real-world engineering patterns straight from someone who ships at scale.",
+      "Bitcoin's ledger just crossed 91K stars—the longest-running open-source project still gaining traction."
+    ],
+    "closing_question": "Which of these are you spinning up first—the AI stack or the ops toolkit?",
+    "tagline": "Five repos reshaping how devs ship, secure, and scale",
+    "cta_headline": "Get trending repos before your team",
+    "cta_subtext": "New repos every morning with the context you actually need to decide what's worth your time."
+  }
+}
