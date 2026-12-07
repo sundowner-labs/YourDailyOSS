@@ -1,0 +1,22 @@
+{
+  "mastodon": "Strata just hit 1,170 stars in a single day—running cutting-edge AI on your laptop is no longer a pipe dream.\n\n• Run GPT-scale models locally without a $10k GPU. Windows, Mac, Linux. Done.\n• The only repo that matters if you're betting on decentralized money's staying power.\n• 21k stars and climbing fast—inference so good Apple Silicon devotees won't shut up about it.\n• What happens when you strip away the network overhead and optimize purely for speed.\n• NVIDIA Blackwell ju…",
+  "bluesky": "Strata just hit 1,170 stars in a single day—running cutting-edge AI on your laptop is no longer a pipe dream.\nWhich one are you spinning up first—local LLM or the Bitcoin validator arc?",
+  "tagline": "Five repos redefining what's possible at home.",
+  "cta_headline": "Trending every morning, your inbox.",
+  "cta_subtext": "Before these hit mainstream, spot them here—daily repos actually worth your time.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Strata just hit 1,170 stars in a single day—running cutting-edge AI on your laptop is no longer a pipe dream.",
+    "repo_lines": [
+      "Run GPT-scale models locally without a $10k GPU. Windows, Mac, Linux. Done.",
+      "The only repo that matters if you're betting on decentralized money's staying power.",
+      "21k stars and climbing fast—inference so good Apple Silicon devotees won't shut up about it.",
+      "What happens when you strip away the network overhead and optimize purely for speed.",
+      "NVIDIA Blackwell just landed. This is built to exploit every ounce of it."
+    ],
+    "closing_question": "Which one are you spinning up first—local LLM or the Bitcoin validator arc?",
+    "tagline": "Five repos redefining what's possible at home.",
+    "cta_headline": "Trending every morning, your inbox.",
+    "cta_subtext": "Before these hit mainstream, spot them here—daily repos actually worth your time."
+  }
+}
