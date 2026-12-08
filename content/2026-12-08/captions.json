@@ -1,0 +1,22 @@
+{
+  "mastodon": "Strata just hit 2,852 stars in a single day—running cutting-edge AI on your laptop is no longer theoretical.\n\n• Turn any messy folder structure into an AI-ready workspace architecture instantly\n• Every AI model you want, running locally on whatever hardware you actually own\n• The longest-running decentralized ledger keeps humming—no drama, just blocks\n• Stop fighting frameworks: design UI with plain language, let AI build it\n• Your secrets, certs, and agent keys in one place…",
+  "bluesky": "Strata just hit 2,852 stars in a single day—running cutting-edge AI on your laptop is no longer theoretical.\nWhich one are you spinning up first—local AI, secrets vault, or generative UI?",
+  "tagline": "Five repos redefining how we build in 2025.",
+  "cta_headline": "Get tomorrow's movers today",
+  "cta_subtext": "GitHub Trending lands in your feed before Hacker News sees it. Daily, no noise.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Strata just hit 2,852 stars in a single day—running cutting-edge AI on your laptop is no longer theoretical.",
+    "repo_lines": [
+      "Turn any messy folder structure into an AI-ready workspace architecture instantly",
+      "Every AI model you want, running locally on whatever hardware you actually own",
+      "The longest-running decentralized ledger keeps humming—no drama, just blocks",
+      "Stop fighting frameworks: design UI with plain language, let AI build it",
+      "Your secrets, certs, and agent keys in one place—actually encrypted, actually open"
+    ],
+    "closing_question": "Which one are you spinning up first—local AI, secrets vault, or generative UI?",
+    "tagline": "Five repos redefining how we build in 2025.",
+    "cta_headline": "Get tomorrow's movers today",
+    "cta_subtext": "GitHub Trending lands in your feed before Hacker News sees it. Daily, no noise."
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "stars": 9220,
+    "stars_today": 1293,
+    "url": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "full_name": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "stars": 56689,
+    "stars_today": 2852,
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "full_name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars": 92129,
+    "stars_today": 573,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "full_name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 20902,
+    "stars_today": 1306,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "full_name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "stars": 33182,
+    "stars_today": 582,
+    "url": "https://github.com/Infisical/infisical"
+  }
+]
