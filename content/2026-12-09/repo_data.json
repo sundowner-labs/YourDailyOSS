@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "stars": 62334,
+    "stars_today": 398,
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "full_name": "helm/helm",
+    "description": "The Kubernetes Package Manager",
+    "language": "Go",
+    "stars": 30762,
+    "stars_today": 23,
+    "url": "https://github.com/helm/helm"
+  },
+  {
+    "full_name": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "stars": 10145,
+    "stars_today": 1709,
+    "url": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "full_name": "ruvnet/ruflo",
+    "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "language": "TypeScript",
+    "stars": 83475,
+    "stars_today": 129,
+    "url": "https://github.com/ruvnet/ruflo"
+  },
+  {
+    "full_name": "prettier/prettier",
+    "description": "Prettier is an opinionated code formatter.",
+    "language": "JavaScript",
+    "stars": 52727,
+    "stars_today": 19,
+    "url": "https://github.com/prettier/prettier"
+  }
+]

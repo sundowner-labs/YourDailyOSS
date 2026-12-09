@@ -1,0 +1,22 @@
+{
+  "mastodon": "One repo gained 1,709 stars overnight—here's what everyone's building with agents today.\n\n• DevTools for AI coding agents just hit 62K stars—the debugger your swarms need.\n• Still managing K8s manifests by hand? Helm does the tedious work for you.\n• Folder structures as agent blueprints—1,709 devs today realized process design just changed.\n• Multi-agent orchestration with memory, learning, and federation baked in—no glue code required.\n• Code formatting stopped being a deba…",
+  "bluesky": "One repo gained 1,709 stars overnight—here's what everyone's building with agents today.\nWhich of these are you shipping with first?",
+  "tagline": "The agent stack is happening right now.",
+  "cta_headline": "Get tomorrow's movers today",
+  "cta_subtext": "GitHub Trending runs daily—catch the repos gaining traction before everyone else does.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "One repo gained 1,709 stars overnight—here's what everyone's building with agents today.",
+    "repo_lines": [
+      "DevTools for AI coding agents just hit 62K stars—the debugger your swarms need.",
+      "Still managing K8s manifests by hand? Helm does the tedious work for you.",
+      "Folder structures as agent blueprints—1,709 devs today realized process design just changed.",
+      "Multi-agent orchestration with memory, learning, and federation baked in—no glue code required.",
+      "Code formatting stopped being a debate 8 years ago. Prettier won. Move on."
+    ],
+    "closing_question": "Which of these are you shipping with first?",
+    "tagline": "The agent stack is happening right now.",
+    "cta_headline": "Get tomorrow's movers today",
+    "cta_subtext": "GitHub Trending runs daily—catch the repos gaining traction before everyone else does."
+  }
+}
