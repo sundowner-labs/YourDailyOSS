@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "stars": 15400,
+    "stars_today": 1598,
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "full_name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 10242,
+    "stars_today": 601,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "full_name": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 83014,
+    "stars_today": 344,
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "full_name": "hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns",
+    "language": "Python",
+    "stars": 68823,
+    "stars_today": 1573,
+    "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+    "full_name": "ruvnet/ruflo",
+    "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "language": "TypeScript",
+    "stars": 83926,
+    "stars_today": 465,
+    "url": "https://github.com/ruvnet/ruflo"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "mastodon": "Magnitude just gained 1,598 stars in one day—run full-size AI models on your MacBook with zero cloud fees.\n\n• Your GPU, RAM, and SSD become one unified inference playground. No more model-too-big errors.\n• Red teamers now have an autonomous agent that hunts like a person who actually knows what they're doing.\n• Train and run LLMs locally without touching the terminal. GGUF, MLX, DeepSeek—all supported.\n• AI agents that remember what they learned. No more context loss, no mor…",
+  "bluesky": "Magnitude just gained 1,598 stars in one day—run full-size AI models on your MacBook with zero cloud fees.\nWhich one are you spinning up first—local inference, red team automation, or autonomous swarms?",
+  "tagline": "Five repos redefining what's possible offline.",
+  "cta_headline": "Trending every morning, 6am UTC",
+  "cta_subtext": "New repos beating their star records daily. Subscribe so you're not catching up two days late.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Magnitude just gained 1,598 stars in one day—run full-size AI models on your MacBook with zero cloud fees.",
+    "repo_lines": [
+      "Your GPU, RAM, and SSD become one unified inference playground. No more model-too-big errors.",
+      "Red teamers now have an autonomous agent that hunts like a person who actually knows what they're doing.",
+      "Train and run LLMs locally without touching the terminal. GGUF, MLX, DeepSeek—all supported.",
+      "AI agents that remember what they learned. No more context loss, no more starting from scratch.",
+      "Multi-agent swarms that coordinate themselves. Deploy once, let Claude and friends do the work."
+    ],
+    "closing_question": "Which one are you spinning up first—local inference, red team automation, or autonomous swarms?",
+    "tagline": "Five repos redefining what's possible offline.",
+    "cta_headline": "Trending every morning, 6am UTC",
+    "cta_subtext": "New repos beating their star records daily. Subscribe so you're not catching up two days late."
+  }
+}
