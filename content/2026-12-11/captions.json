@@ -1,0 +1,22 @@
+{
+  "mastodon": "Magnitude just pulled in 1,741 stars in one day—a Rust inference engine that runs full LLMs on your MacBook.\n\n• AI agents stop being Slack bots. They actually *do* work inside your chat.\n• Finally: run models on consumer hardware without cloud fees or sneaky telemetry.\n• Your Claude coding agent just got 99% leaner—context pollution: solved.\n• Salesforce's agent skill pack unlocks custom actions without reinventing the wheel.\n• 270K stars and climbing: the agent framework th…",
+  "bluesky": "Magnitude just pulled in 1,741 stars in one day—a Rust inference engine that runs full LLMs on your MacBook.\nWhich one are you spinning up first—local inference, chat agents, or agent-native coding?",
+  "tagline": "Five repos redefining what agents actually do.",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "Trending repos hit different before they explode. Get first pick, every morning.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Magnitude just pulled in 1,741 stars in one day—a Rust inference engine that runs full LLMs on your MacBook.",
+    "repo_lines": [
+      "AI agents stop being Slack bots. They actually *do* work inside your chat.",
+      "Finally: run models on consumer hardware without cloud fees or sneaky telemetry.",
+      "Your Claude coding agent just got 99% leaner—context pollution: solved.",
+      "Salesforce's agent skill pack unlocks custom actions without reinventing the wheel.",
+      "270K stars and climbing: the agent framework that actually scales with complexity."
+    ],
+    "closing_question": "Which one are you spinning up first—local inference, chat agents, or agent-native coding?",
+    "tagline": "Five repos redefining what agents actually do.",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "Trending repos hit different before they explode. Get first pick, every morning."
+  }
+}
