@@ -1,0 +1,22 @@
+{
+  "mastodon": "LangBot just hit +1,556 stars in a single day—AI agents that actually live in your Slack, Discord, WeChat, and 10 other chat apps.\n\n• Stop feeding your AI agent garbage context—99% fewer bytes, same output quality.\n• Security audits that machines can verify and trust—no more gray-area findings.\n• Deploy agents directly into every chat platform your team actually uses daily.\n• Real-time geopolitical intel, shipping routes, and market risk in one open API.\n• Pre-built AI skill…",
+  "bluesky": "LangBot just hit +1,556 stars in a single day—AI agents that actually live in your Slack, Discord, WeChat, and 10 other chat apps.\nWhich of these would actually ship to production in your stack first?",
+  "tagline": "Five repos shipping agents that actually work.",
+  "cta_headline": "New trending repos every morning",
+  "cta_subtext": "Get repos while they're hot—before they become everyone else's default tool.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "LangBot just hit +1,556 stars in a single day—AI agents that actually live in your Slack, Discord, WeChat, and 10 other chat apps.",
+    "repo_lines": [
+      "Stop feeding your AI agent garbage context—99% fewer bytes, same output quality.",
+      "Security audits that machines can verify and trust—no more gray-area findings.",
+      "Deploy agents directly into every chat platform your team actually uses daily.",
+      "Real-time geopolitical intel, shipping routes, and market risk in one open API.",
+      "Pre-built AI skills that work across 40+ agent frameworks—zero vendor lock-in."
+    ],
+    "closing_question": "Which of these would actually ship to production in your stack first?",
+    "tagline": "Five repos shipping agents that actually work.",
+    "cta_headline": "New trending repos every morning",
+    "cta_subtext": "Get repos while they're hot—before they become everyone else's default tool."
+  }
+}
