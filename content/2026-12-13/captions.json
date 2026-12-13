@@ -1,0 +1,22 @@
+{
+  "mastodon": "38K stars and climbing: a plugin that just solved the token bloat problem every AI coding agent dreads.\n\n• Your Claude/Copilot agents just got 99% leaner—context window stays clean, outputs stay useful.\n• GPU-accelerated UI framework that proves Rust can move as fast as it thinks.\n• AI agents living rent-free in Discord/Slack/WeChat/everywhere—no separate app needed.\n• Self-hosted penetration testing that doesn't require a pen tester's judgment calls.\n• Path of Exile 2's com…",
+  "bluesky": "38K stars and climbing: a plugin that just solved the token bloat problem every AI coding agent dreads.\nWhich one are you spinning up first—the context cleaner or the agent swarm?",
+  "tagline": "five repos rewriting what's possible today",
+  "cta_headline": "Trending every morning, no noise",
+  "cta_subtext": "Get repos that actually shipped something new before your code review standup.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "38K stars and climbing: a plugin that just solved the token bloat problem every AI coding agent dreads.",
+    "repo_lines": [
+      "Your Claude/Copilot agents just got 99% leaner—context window stays clean, outputs stay useful.",
+      "GPU-accelerated UI framework that proves Rust can move as fast as it thinks.",
+      "AI agents living rent-free in Discord/Slack/WeChat/everywhere—no separate app needed.",
+      "Self-hosted penetration testing that doesn't require a pen tester's judgment calls.",
+      "Path of Exile 2's community build planner—theorycraft without leaving your terminal."
+    ],
+    "closing_question": "Which one are you spinning up first—the context cleaner or the agent swarm?",
+    "tagline": "five repos rewriting what's possible today",
+    "cta_headline": "Trending every morning, no noise",
+    "cta_subtext": "Get repos that actually shipped something new before your code review standup."
+  }
+}

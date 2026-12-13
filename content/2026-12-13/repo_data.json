@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "language": "JavaScript",
+    "stars": 38175,
+    "stars_today": 1274,
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "full_name": "zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+    "language": "Rust",
+    "stars": 6173,
+    "stars_today": 649,
+    "url": "https://github.com/zed-industries/gpui"
+  },
+  {
+    "full_name": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "language": "Python",
+    "stars": 24147,
+    "stars_today": 927,
+    "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "full_name": "BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "stars": 39561,
+    "stars_today": 1090,
+    "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+    "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "language": "Lua",
+    "stars": 2224,
+    "stars_today": 108,
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+  }
+]
