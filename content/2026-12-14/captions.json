@@ -1,0 +1,22 @@
+{
+  "mastodon": "A single repo just gained 1,646 stars in one day—here's what else is exploding in the agent dev ecosystem right now.\n\n• Your AI coding agent's context window is drowning. This fixes it—99% less noise, same results.\n• Laziness as a feature: teach your agent to skip work like a 10x dev would.\n• Security audits that actually prove what they found. Machine-readable, independently verified.\n• Adult content aggregator hitting the charts: privacy-first, cross-platform, offline-capa…",
+  "bluesky": "A single repo just gained 1,646 stars in one day—here's what else is exploding in the agent dev ecosystem right now.\nWhich of these solves your actual problem today?",
+  "tagline": "Five repos redefining what agents can actually do",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "New agent tools and frameworks hit trending every 24h—follow for the ones that actually ship.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A single repo just gained 1,646 stars in one day—here's what else is exploding in the agent dev ecosystem right now.",
+    "repo_lines": [
+      "Your AI coding agent's context window is drowning. This fixes it—99% less noise, same results.",
+      "Laziness as a feature: teach your agent to skip work like a 10x dev would.",
+      "Security audits that actually prove what they found. Machine-readable, independently verified.",
+      "Adult content aggregator hitting the charts: privacy-first, cross-platform, offline-capable.",
+      "Real-time geopolitics dashboard for people who need to know what's actually happening *now*."
+    ],
+    "closing_question": "Which of these solves your actual problem today?",
+    "tagline": "Five repos redefining what agents can actually do",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "New agent tools and frameworks hit trending every 24h—follow for the ones that actually ship."
+  }
+}
