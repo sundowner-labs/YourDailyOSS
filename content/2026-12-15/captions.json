@@ -1,0 +1,22 @@
+{
+  "mastodon": "A video editor just gained 3,188 stars in one day—HeyGen's hyperframes lets you generate, edit, and render full MP4s by writing HTML.\n\n• Red team automation that actually learns and adapts mid-operation.\n• Write HTML, get MP4: AI video generation that speaks developer.\n• Agent framework so flexible it scales from hobby projects to production.\n• Minecraft reimagined in Rust—performance overhaul for a generation.\n• One client, every adult platform: unified search, offline, enc…",
+  "bluesky": "A video editor just gained 3,188 stars in one day—HeyGen's hyperframes lets you generate, edit, and render full MP4s by writing HTML.\nWhich of these would actually ship in your next project?",
+  "tagline": "Five repos rewriting what's possible.",
+  "cta_headline": "Don't miss what's trending tomorrow",
+  "cta_subtext": "New high-velocity projects hit daily—follow to catch them before 10K others do.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A video editor just gained 3,188 stars in one day—HeyGen's hyperframes lets you generate, edit, and render full MP4s by writing HTML.",
+    "repo_lines": [
+      "Red team automation that actually learns and adapts mid-operation.",
+      "Write HTML, get MP4: AI video generation that speaks developer.",
+      "Agent framework so flexible it scales from hobby projects to production.",
+      "Minecraft reimagined in Rust—performance overhaul for a generation.",
+      "One client, every adult platform: unified search, offline, encrypted."
+    ],
+    "closing_question": "Which of these would actually ship in your next project?",
+    "tagline": "Five repos rewriting what's possible.",
+    "cta_headline": "Don't miss what's trending tomorrow",
+    "cta_subtext": "New high-velocity projects hit daily—follow to catch them before 10K others do."
+  }
+}
