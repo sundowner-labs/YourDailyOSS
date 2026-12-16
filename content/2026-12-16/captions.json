@@ -1,0 +1,22 @@
+{
+  "mastodon": "A video editor just gained 3,193 stars in 24 hours—and it lets you create entire videos by writing HTML.\n\n• Red team automation that actually learns. The hacking agent that scales with your operation.\n• Stop exporting. Write HTML, get MP4. Video creation for people who think in code.\n• Agent architecture that doesn't need retraining. It genuinely grows smarter as you use it.\n• Minecraft's engine reimagined in systems language. What performance looks like when you strip the c…",
+  "bluesky": "A video editor just gained 3,193 stars in 24 hours—and it lets you create entire videos by writing HTML.\nWhich one are you spinning up first—the agent, the video tool, or Minecraft in Rust?",
+  "tagline": "Five projects reshaping what's possible today",
+  "cta_headline": "New repos. Same time tomorrow.",
+  "cta_subtext": "Trending doesn't mean overhyped. We pick what's actually shipping and gaining traction.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A video editor just gained 3,193 stars in 24 hours—and it lets you create entire videos by writing HTML.",
+    "repo_lines": [
+      "Red team automation that actually learns. The hacking agent that scales with your operation.",
+      "Stop exporting. Write HTML, get MP4. Video creation for people who think in code.",
+      "Agent architecture that doesn't need retraining. It genuinely grows smarter as you use it.",
+      "Minecraft's engine reimagined in systems language. What performance looks like when you strip the cruft.",
+      "One client, every content format, zero friction. Privacy-first aggregation that actually works."
+    ],
+    "closing_question": "Which one are you spinning up first—the agent, the video tool, or Minecraft in Rust?",
+    "tagline": "Five projects reshaping what's possible today",
+    "cta_headline": "New repos. Same time tomorrow.",
+    "cta_subtext": "Trending doesn't mean overhyped. We pick what's actually shipping and gaining traction."
+  }
+}
