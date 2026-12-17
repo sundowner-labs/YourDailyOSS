@@ -3,40 +3,40 @@
     "full_name": "openai/plugins",
     "description": "OpenAI Plugins",
     "language": "JavaScript",
-    "stars": 10086,
-    "stars_today": 620,
+    "stars": 11180,
+    "stars_today": 1238,
     "url": "https://github.com/openai/plugins"
-  },
-  {
-    "full_name": "danieldaeschle/rusty-teams",
-    "description": "A fast, native Microsoft Teams chat client.",
-    "language": "Rust",
-    "stars": 2609,
-    "stars_today": 825,
-    "url": "https://github.com/danieldaeschle/rusty-teams"
-  },
-  {
-    "full_name": "heygen-com/hyperframes",
-    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "language": "TypeScript",
-    "stars": 108564,
-    "stars_today": 2118,
-    "url": "https://github.com/heygen-com/hyperframes"
-  },
-  {
-    "full_name": "shanraisshan/claude-code-best-practice",
-    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "language": "HTML",
-    "stars": 71287,
-    "stars_today": 753,
-    "url": "https://github.com/shanraisshan/claude-code-best-practice"
   },
   {
     "full_name": "mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stars": 349599,
-    "stars_today": 1313,
+    "stars": 350783,
+    "stars_today": 1341,
     "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 72431,
+    "stars_today": 1270,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "full_name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 5908,
+    "stars_today": 242,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "full_name": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "stars": 3036,
+    "stars_today": 669,
+    "url": "https://github.com/danieldaeschle/rusty-teams"
   }
 ]

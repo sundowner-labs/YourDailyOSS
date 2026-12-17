@@ -1,22 +1,22 @@
 {
-  "mastodon": "One repo gained 2,118 stars in a day—HeyGen just dropped an AI video editor that lets you generate full videos from plain HTML.\n\n• OpenAI's plugin system: the bridge between ChatGPT and actual tools that do things.\n• Native Teams client built in Rust—finally, a chat app that doesn't need 2GB of RAM.\n• Write HTML, get MP4. Claude-powered video generation that actually works.\n• Claude prompt engineering distilled into runnable practices, not theory.\n• Real engineer workflows s…",
-  "bluesky": "One repo gained 2,118 stars in a day—HeyGen just dropped an AI video editor that lets you generate full videos from plain HTML.\nWhich of these are you spinning up first—the video generator or the native Teams client?",
-  "tagline": "Five repos redefining what's possible right now",
-  "cta_headline": "Don't miss tomorrow's wave",
-  "cta_subtext": "New trends hit daily. Follow for the repos actually shipping, not the hype.",
+  "mastodon": "350K stars in one repo—and it just gained 1,341 today because engineers are finally organizing their actual workflows.\n\n• OpenAI's plugin system: the bridge between ChatGPT ambition and real integration work.\n• Real engineer skills, unfiltered. The .agents directory dump that became canonical.\n• Claude prompting patterns so good they're now a 72K-star reference implementation.\n• Gemini's missing manual: actual SDK patterns when the docs leave you guessing.\n• Rust + Teams = d…",
+  "bluesky": "350K stars in one repo—and it just gained 1,341 today because engineers are finally organizing their actual workflows.\nWhich one are you forking first—the AI skill set or the native Teams rewrite?",
+  "tagline": "Five repos redefining how engineers actually ship.",
+  "cta_headline": "New trending drops daily",
+  "cta_subtext": "Catch repos while they're heating up, before they're everywhere else.",
   "_meta": {
     "mode": "llm (claude-haiku-4-5-20251001)",
-    "hook": "One repo gained 2,118 stars in a day—HeyGen just dropped an AI video editor that lets you generate full videos from plain HTML.",
+    "hook": "350K stars in one repo—and it just gained 1,341 today because engineers are finally organizing their actual workflows.",
     "repo_lines": [
-      "OpenAI's plugin system: the bridge between ChatGPT and actual tools that do things.",
-      "Native Teams client built in Rust—finally, a chat app that doesn't need 2GB of RAM.",
-      "Write HTML, get MP4. Claude-powered video generation that actually works.",
-      "Claude prompt engineering distilled into runnable practices, not theory.",
-      "Real engineer workflows straight from production—no filler, just the goods."
+      "OpenAI's plugin system: the bridge between ChatGPT ambition and real integration work.",
+      "Real engineer skills, unfiltered. The .agents directory dump that became canonical.",
+      "Claude prompting patterns so good they're now a 72K-star reference implementation.",
+      "Gemini's missing manual: actual SDK patterns when the docs leave you guessing.",
+      "Rust + Teams = desktop chat client fast enough to make Electron sweat."
     ],
-    "closing_question": "Which of these are you spinning up first—the video generator or the native Teams client?",
-    "tagline": "Five repos redefining what's possible right now",
-    "cta_headline": "Don't miss tomorrow's wave",
-    "cta_subtext": "New trends hit daily. Follow for the repos actually shipping, not the hype."
+    "closing_question": "Which one are you forking first—the AI skill set or the native Teams rewrite?",
+    "tagline": "Five repos redefining how engineers actually ship.",
+    "cta_headline": "New trending drops daily",
+    "cta_subtext": "Catch repos while they're heating up, before they're everywhere else."
   }
 }
