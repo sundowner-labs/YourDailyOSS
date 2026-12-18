@@ -1,0 +1,22 @@
+{
+  "mastodon": "mattpocock's .agents directory just hit 350k+ stars—and engineers are treating it like a playbook for actually shipping.\n\n• Real engineers' actual toolkit, not theory. Straight from someone who ships.\n• Code-to-cinema in one repo. Your agent directs the motion design now.\n• Plugin architecture that shaped how AI integrates everywhere you work.\n• 35 years of interpreter history compressed into the most-forked open source ever.\n• Gemini's native skills SDK—what everyone's buil…",
+  "bluesky": "mattpocock's .agents directory just hit 350k+ stars—and engineers are treating it like a playbook for actually shipping.\nWhich one are you forking first—the agent skills or the motion code?",
+  "tagline": "Five repos redefining what engineers actually build with.",
+  "cta_headline": "Get today's repos in your feed",
+  "cta_subtext": "Trending moves fast. See what ships before everyone else catches on.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "mattpocock's .agents directory just hit 350k+ stars—and engineers are treating it like a playbook for actually shipping.",
+    "repo_lines": [
+      "Real engineers' actual toolkit, not theory. Straight from someone who ships.",
+      "Code-to-cinema in one repo. Your agent directs the motion design now.",
+      "Plugin architecture that shaped how AI integrates everywhere you work.",
+      "35 years of interpreter history compressed into the most-forked open source ever.",
+      "Gemini's native skills SDK—what everyone's building against right now."
+    ],
+    "closing_question": "Which one are you forking first—the agent skills or the motion code?",
+    "tagline": "Five repos redefining what engineers actually build with.",
+    "cta_headline": "Get today's repos in your feed",
+    "cta_subtext": "Trending moves fast. See what ships before everyone else catches on."
+  }
+}

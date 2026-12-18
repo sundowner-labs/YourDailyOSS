@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 351984,
+    "stars_today": 1242,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "full_name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 3934,
+    "stars_today": 768,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "full_name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 11966,
+    "stars_today": 1117,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "full_name": "php/php-src",
+    "description": "The PHP Interpreter",
+    "language": "C",
+    "stars": 41976,
+    "stars_today": 41,
+    "url": "https://github.com/php/php-src"
+  },
+  {
+    "full_name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 6547,
+    "stars_today": 711,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  }
+]
