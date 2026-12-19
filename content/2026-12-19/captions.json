@@ -1,0 +1,22 @@
+{
+  "mastodon": "One TypeScript repo added 1,319 stars in 24 hours—here's what broke the internet today.\n\n• Google's parametric human models just went open. Perception stacks included.\n• Code that directs its own cinematic films. AI as your creative director.\n• 3,823 battle-tested agent skills. Claude, Cursor, Gemini—all supported.\n• AI agents now share knowledge like Docker images. Portable. Verifiable. Local.\n• Real engineer workflows escaped into an open repo. 350k stars say it works.\n\nWh…",
+  "bluesky": "One TypeScript repo added 1,319 stars in 24 hours—here's what broke the internet today.\nWhich one are you spinning up first—the agent skill library or the knowledge sharing layer?",
+  "tagline": "Five repos rewriting what's possible today",
+  "cta_headline": "Get tomorrow's breakthroughs first",
+  "cta_subtext": "New high-velocity repos hit your feed daily—catch the ones that move fast before everyone else.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "One TypeScript repo added 1,319 stars in 24 hours—here's what broke the internet today.",
+    "repo_lines": [
+      "Google's parametric human models just went open. Perception stacks included.",
+      "Code that directs its own cinematic films. AI as your creative director.",
+      "3,823 battle-tested agent skills. Claude, Cursor, Gemini—all supported.",
+      "AI agents now share knowledge like Docker images. Portable. Verifiable. Local.",
+      "Real engineer workflows escaped into an open repo. 350k stars say it works."
+    ],
+    "closing_question": "Which one are you spinning up first—the agent skill library or the knowledge sharing layer?",
+    "tagline": "Five repos rewriting what's possible today",
+    "cta_headline": "Get tomorrow's breakthroughs first",
+    "cta_subtext": "New high-velocity repos hit your feed daily—catch the ones that move fast before everyone else."
+  }
+}
