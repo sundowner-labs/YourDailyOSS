@@ -1,0 +1,22 @@
+{
+  "mastodon": "Cinetic just gained 1,368 stars in a day—your coding agent can now direct full cinematic sequences from pure code.\n\n• Google's parametric humans aren't sci-fi—they're shipping with perception stacks ready to build on.\n• Knowledge Images let AI agents prove their work. Portable, verifiable, no vector DB black box.\n• Stop rendering motion design by hand. Let your agent direct it.\n• Agents need a protocol to actually live in your app—AG-UI is it.\n• Rust harness built for teams…",
+  "bluesky": "Cinetic just gained 1,368 stars in a day—your coding agent can now direct full cinematic sequences from pure code.\nWhich one are you integrating into your stack first?",
+  "tagline": "Agents just got smarter, faster, and more integrated.",
+  "cta_headline": "New trending repos every morning",
+  "cta_subtext": "Track the exact moment agent frameworks and AI tooling shift—before everyone else catches on.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Cinetic just gained 1,368 stars in a day—your coding agent can now direct full cinematic sequences from pure code.",
+    "repo_lines": [
+      "Google's parametric humans aren't sci-fi—they're shipping with perception stacks ready to build on.",
+      "Knowledge Images let AI agents prove their work. Portable, verifiable, no vector DB black box.",
+      "Stop rendering motion design by hand. Let your agent direct it.",
+      "Agents need a protocol to actually live in your app—AG-UI is it.",
+      "Rust harness built for teams running dozens of agents at once without melting your infrastructure."
+    ],
+    "closing_question": "Which one are you integrating into your stack first?",
+    "tagline": "Agents just got smarter, faster, and more integrated.",
+    "cta_headline": "New trending repos every morning",
+    "cta_subtext": "Track the exact moment agent frameworks and AI tooling shift—before everyone else catches on."
+  }
+}
