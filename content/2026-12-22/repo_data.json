@@ -1,42 +1,42 @@
 [
   {
-    "full_name": "Leonxlnx/cinetic",
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "language": "TypeScript",
-    "stars": 8882,
-    "stars_today": 1926,
-    "url": "https://github.com/Leonxlnx/cinetic"
+    "full_name": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "stars": 8648,
+    "stars_today": 2494,
+    "url": "https://github.com/NVIDIA/NOCA"
   },
   {
     "full_name": "google/GNM",
     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "language": "Python",
-    "stars": 6688,
-    "stars_today": 1839,
+    "stars": 8180,
+    "stars_today": 2300,
     "url": "https://github.com/google/GNM"
   },
   {
-    "full_name": "openhackai/OpenHack",
-    "description": "The #1 Open Source Pentest Harness",
-    "language": "TypeScript",
-    "stars": 4107,
-    "stars_today": 1134,
-    "url": "https://github.com/openhackai/OpenHack"
+    "full_name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "stars": 12113,
+    "stars_today": 568,
+    "url": "https://github.com/deepseek-ai/3FS"
   },
   {
-    "full_name": "debpalash/VoiceStudio",
-    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "full_name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "language": "Python",
-    "stars": 133179,
-    "stars_today": 1640,
-    "url": "https://github.com/debpalash/VoiceStudio"
+    "stars": 7751,
+    "stars_today": 457,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
   },
   {
-    "full_name": "fastrepl/anarlog",
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "language": "Rust",
-    "stars": 12557,
-    "stars_today": 793,
-    "url": "https://github.com/fastrepl/anarlog"
+    "full_name": "google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "language": "Python",
+    "stars": 26709,
+    "stars_today": 109,
+    "url": "https://github.com/google/skills"
   }
 ]
