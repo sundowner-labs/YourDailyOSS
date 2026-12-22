@@ -1,0 +1,22 @@
+{
+  "mastodon": "A voice cloning tool just hit 133K stars—and it's fully local, offline, and speaks 646 languages.\n\n• AI directors your code into cinematic motion—no After Effects, pure algorithmic filmmaking.\n• Google's parametric human models unlock perception tasks without the black box.\n• One harness to pentest everything—the ops team's new favorite power tool.\n• Replace your SaaS voice subscription with a single local install and total privacy.\n• Your meeting notes get indexed, searchab…",
+  "bluesky": "A voice cloning tool just hit 133K stars—and it's fully local, offline, and speaks 646 languages.\nWhich one are you spinning up first—the voice tool or the AI filmmaker?",
+  "tagline": "Five repos that just leveled up the game.",
+  "cta_headline": "New trending repos every morning",
+  "cta_subtext": "Get the repos shipping right now before they hit mainstream hype.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A voice cloning tool just hit 133K stars—and it's fully local, offline, and speaks 646 languages.",
+    "repo_lines": [
+      "AI directors your code into cinematic motion—no After Effects, pure algorithmic filmmaking.",
+      "Google's parametric human models unlock perception tasks without the black box.",
+      "One harness to pentest everything—the ops team's new favorite power tool.",
+      "Replace your SaaS voice subscription with a single local install and total privacy.",
+      "Your meeting notes get indexed, searchable, and secure—zero cloud, zero creep."
+    ],
+    "closing_question": "Which one are you spinning up first—the voice tool or the AI filmmaker?",
+    "tagline": "Five repos that just leveled up the game.",
+    "cta_headline": "New trending repos every morning",
+    "cta_subtext": "Get the repos shipping right now before they hit mainstream hype."
+  }
+}
