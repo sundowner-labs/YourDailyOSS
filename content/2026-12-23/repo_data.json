@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "language": "Python",
+    "stars": 29400,
+    "stars_today": 14,
+    "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "full_name": "pydantic/pydantic",
+    "description": "Data validation using Python type hints",
+    "language": "Python",
+    "stars": 30101,
+    "stars_today": 32,
+    "url": "https://github.com/pydantic/pydantic"
+  },
+  {
+    "full_name": "apache/kafka",
+    "description": "Apache Kafka - A distributed event streaming platform",
+    "language": "Java",
+    "stars": 34429,
+    "stars_today": 11,
+    "url": "https://github.com/apache/kafka"
+  },
+  {
+    "full_name": "solidjs/solid",
+    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "language": "TypeScript",
+    "stars": 37173,
+    "stars_today": 1,
+    "url": "https://github.com/solidjs/solid"
+  },
+  {
+    "full_name": "sveltejs/svelte",
+    "description": "web development for the rest of us",
+    "language": "JavaScript",
+    "stars": 90218,
+    "stars_today": 18,
+    "url": "https://github.com/sveltejs/svelte"
+  }
+]

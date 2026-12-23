@@ -1,0 +1,22 @@
+{
+  "mastodon": "Pydantic just hit 30K stars with a +32 day surge—the Python community is collectively betting on type-safe data validation.\n\n• MLflow went from notebook chaos to production-ready AI ops in one platform.\n• Pydantic turns your type hints into an iron-clad validation fortress.\n• Kafka powers the event streams that move billions of messages daily.\n• Solid proves you don't need a 200KB framework to build blazing UIs.\n• Svelte's 90K stars say it all: the developer experience tax i…",
+  "bluesky": "Pydantic just hit 30K stars with a +32 day surge—the Python community is collectively betting on type-safe data validation.\nWhich one are you actually shipping with this week?",
+  "tagline": "Five repos redefining how we build.",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "Trending early means you ship before everyone else figures it out.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Pydantic just hit 30K stars with a +32 day surge—the Python community is collectively betting on type-safe data validation.",
+    "repo_lines": [
+      "MLflow went from notebook chaos to production-ready AI ops in one platform.",
+      "Pydantic turns your type hints into an iron-clad validation fortress.",
+      "Kafka powers the event streams that move billions of messages daily.",
+      "Solid proves you don't need a 200KB framework to build blazing UIs.",
+      "Svelte's 90K stars say it all: the developer experience tax is officially dead."
+    ],
+    "closing_question": "Which one are you actually shipping with this week?",
+    "tagline": "Five repos redefining how we build.",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "Trending early means you ship before everyone else figures it out."
+  }
+}
