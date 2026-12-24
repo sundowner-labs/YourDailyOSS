@@ -1,0 +1,22 @@
+{
+  "mastodon": "NVIDIA's new computer-use agent just gained 1,654 stars in 24 hours—it's automating entire desktop workflows.\n\n• Design intelligence that actually understands UX across web, mobile, desktop. No more guessing.\n• Gemini's demo playbook is open: see exactly how Google built those mind-bending model showcases.\n• Pre-built agent skills for Google's entire ecosystem. Plug-and-play AI for Workspace, Cloud, Maps.\n• Click, type, navigate—NOCA agents see your screen and act autonomous…",
+  "bluesky": "NVIDIA's new computer-use agent just gained 1,654 stars in 24 hours—it's automating entire desktop workflows.\nWhich one are you spinning up first—the design agent or the desktop automation?",
+  "tagline": "five repos redefining what AI agents can actually do",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "New agent frameworks drop daily. Follow for the ones that actually change how you build.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "NVIDIA's new computer-use agent just gained 1,654 stars in 24 hours—it's automating entire desktop workflows.",
+    "repo_lines": [
+      "Design intelligence that actually understands UX across web, mobile, desktop. No more guessing.",
+      "Gemini's demo playbook is open: see exactly how Google built those mind-bending model showcases.",
+      "Pre-built agent skills for Google's entire ecosystem. Plug-and-play AI for Workspace, Cloud, Maps.",
+      "Click, type, navigate—NOCA agents see your screen and act autonomously. Desktop automation leveled up.",
+      "One unified API to run any LLM, plus a full agent toolkit. The glue layer AI actually needed."
+    ],
+    "closing_question": "Which one are you spinning up first—the design agent or the desktop automation?",
+    "tagline": "five repos redefining what AI agents can actually do",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "New agent frameworks drop daily. Follow for the ones that actually change how you build."
+  }
+}

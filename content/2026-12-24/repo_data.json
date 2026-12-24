@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 169945,
+    "stars_today": 1267,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "full_name": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "language": "JavaScript",
+    "stars": 9353,
+    "stars_today": 550,
+    "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+    "full_name": "google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "language": "Python",
+    "stars": 27419,
+    "stars_today": 265,
+    "url": "https://github.com/google/skills"
+  },
+  {
+    "full_name": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "stars": 12242,
+    "stars_today": 1654,
+    "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "full_name": "earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "language": "TypeScript",
+    "stars": 129377,
+    "stars_today": 424,
+    "url": "https://github.com/earendil-works/pi"
+  }
+]
