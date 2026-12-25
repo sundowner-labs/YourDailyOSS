@@ -1,0 +1,22 @@
+{
+  "mastodon": "Dart's hottest repo just gained 2,386 stars in a single day—pocket-sized AI agents that work offline AND remote-control your desktop.\n\n• Personal news AI that actually knows what you care about. Daily, bilingual, no algorithm nonsense.\n• DeepSeek meets Claude meets your phone. Run serious agents locally, or steer your whole dev setup from mobile.\n• Gemini's secret sauce. The prompts and patterns that made those viral demos actually work.\n• Code review that scales. Alibaba-gr…",
+  "bluesky": "Dart's hottest repo just gained 2,386 stars in a single day—pocket-sized AI agents that work offline AND remote-control your desktop.\nWhich one are you spinning up first—the news radar or the pocket AI agent?",
+  "tagline": "Five repos reshaping how we build, review, and ship AI.",
+  "cta_headline": "Don't miss tomorrow's wave",
+  "cta_subtext": "Follow for trending repos that actually change how you code, delivered before the hype cycle hits.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Dart's hottest repo just gained 2,386 stars in a single day—pocket-sized AI agents that work offline AND remote-control your desktop.",
+    "repo_lines": [
+      "Personal news AI that actually knows what you care about. Daily, bilingual, no algorithm nonsense.",
+      "DeepSeek meets Claude meets your phone. Run serious agents locally, or steer your whole dev setup from mobile.",
+      "Gemini's secret sauce. The prompts and patterns that made those viral demos actually work.",
+      "Code review that scales. Alibaba-grade LLM Agent + deterministic rules catches the stuff humans miss.",
+      "One platform for the entire AI lifecycle. Debug, eval, monitor, ship—and actually know what it costs."
+    ],
+    "closing_question": "Which one are you spinning up first—the news radar or the pocket AI agent?",
+    "tagline": "Five repos reshaping how we build, review, and ship AI.",
+    "cta_headline": "Don't miss tomorrow's wave",
+    "cta_subtext": "Follow for trending repos that actually change how you code, delivered before the hype cycle hits."
+  }
+}
