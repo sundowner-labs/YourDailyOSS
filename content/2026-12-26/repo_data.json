@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "Thysrael/Horizon",
+    "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+    "language": "Python",
+    "stars": 19514,
+    "stars_today": 1295,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 7991,
+    "stars_today": 519,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 172917,
+    "stars_today": 1280,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "full_name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "language": "C++",
+    "stars": 15262,
+    "stars_today": 247,
+    "url": "https://github.com/google/or-tools"
+  },
+  {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 12796,
+    "stars_today": 1377,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  }
+]

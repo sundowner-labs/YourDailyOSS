@@ -1,0 +1,22 @@
+{
+  "mastodon": "A single Python repo just gained 1,377 stars in one day by turning any website into a typed API in seconds.\n\n• Stop doom-scrolling. AI generates your personalized news briefing daily.\n• Request → instant 2D game art. Even playable browser games, no art skills needed.\n• Design systems that scale across web, mobile, desktop. One AI skill, all platforms.\n• Google's secret weapon for routing, scheduling, optimization problems at scale.\n• Claude can now reverse-engineer live webs…",
+  "bluesky": "A single Python repo just gained 1,377 stars in one day by turning any website into a typed API in seconds.\nWhich one are you building with first—the news radar, the game generator, or the API reverser?",
+  "tagline": "Five repos rewriting what AI can automate",
+  "cta_headline": "New trending repos every morning",
+  "cta_subtext": "Get them before the community explodes—these repos are moving fast right now.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A single Python repo just gained 1,377 stars in one day by turning any website into a typed API in seconds.",
+    "repo_lines": [
+      "Stop doom-scrolling. AI generates your personalized news briefing daily.",
+      "Request → instant 2D game art. Even playable browser games, no art skills needed.",
+      "Design systems that scale across web, mobile, desktop. One AI skill, all platforms.",
+      "Google's secret weapon for routing, scheduling, optimization problems at scale.",
+      "Claude can now reverse-engineer live websites into production-ready API clients."
+    ],
+    "closing_question": "Which one are you building with first—the news radar, the game generator, or the API reverser?",
+    "tagline": "Five repos rewriting what AI can automate",
+    "cta_headline": "New trending repos every morning",
+    "cta_subtext": "Get them before the community explodes—these repos are moving fast right now."
+  }
+}
