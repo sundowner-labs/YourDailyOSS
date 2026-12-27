@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "Thysrael/Horizon",
+    "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+    "language": "Python",
+    "stars": 20950,
+    "stars_today": 1578,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 8903,
+    "stars_today": 770,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "full_name": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+    "language": "Python",
+    "stars": 126569,
+    "stars_today": 1925,
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "full_name": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "language": "Python",
+    "stars": 7993,
+    "stars_today": 679,
+    "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  {
+    "full_name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "language": "C++",
+    "stars": 15919,
+    "stars_today": 645,
+    "url": "https://github.com/google/or-tools"
+  }
+]

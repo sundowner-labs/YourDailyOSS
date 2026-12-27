@@ -1,0 +1,22 @@
+{
+  "mastodon": "Agent-Reach just hit 126K stars in a single day—giving AI agents unfettered access to the entire internet.\n\n• Stop missing news. AI reads the web so your briefing is actually personalized.\n• Turn a game idea into playable browser art in seconds. No sprite sheets. No manual.\n• Your agent can now see Twitter, Reddit, YouTube, everything—without burning API credits.\n• LinkedIn content that doesn't sound like LinkedIn. Claude writes posts that actually land.\n• Google's optimizat…",
+  "bluesky": "Agent-Reach just hit 126K stars in a single day—giving AI agents unfettered access to the entire internet.\nWhich one are you forking first—the news radar or the game sprite generator?",
+  "tagline": "Five repos that just leveled up your AI game",
+  "cta_headline": "New trending repos every morning",
+  "cta_subtext": "Get the repos that actually ship before the hype cycle catches up. Stars, not fluff.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "Agent-Reach just hit 126K stars in a single day—giving AI agents unfettered access to the entire internet.",
+    "repo_lines": [
+      "Stop missing news. AI reads the web so your briefing is actually personalized.",
+      "Turn a game idea into playable browser art in seconds. No sprite sheets. No manual.",
+      "Your agent can now see Twitter, Reddit, YouTube, everything—without burning API credits.",
+      "LinkedIn content that doesn't sound like LinkedIn. Claude writes posts that actually land.",
+      "Google's optimization engine: the math behind every routing app, scheduler, and solver."
+    ],
+    "closing_question": "Which one are you forking first—the news radar or the game sprite generator?",
+    "tagline": "Five repos that just leveled up your AI game",
+    "cta_headline": "New trending repos every morning",
+    "cta_subtext": "Get the repos that actually ship before the hype cycle catches up. Stars, not fluff."
+  }
+}
