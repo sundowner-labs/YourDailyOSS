@@ -1,0 +1,22 @@
+{
+  "mastodon": "An autonomous hacking agent just crossed 28k stars with 1,546 added today—and that's not even the wildest thing on this list.\n\n• AI that generates playable 2D games from text prompts. No game dev skills required.\n• Cut through info overload: personalized news feed curated by AI, in real time.\n• WeChat desktop app that actually respects your privacy—now with agent automation.\n• Red teamers have a new weapon: fully autonomous penetration testing that learns.\n• GPU simulation a…",
+  "bluesky": "An autonomous hacking agent just crossed 28k stars with 1,546 added today—and that's not even the wildest thing on this list.\nWhich one are you forking first—the game generator or the hacking agent?",
+  "tagline": "Five repos. Zero productivity today.",
+  "cta_headline": "Trending every morning, inbox.",
+  "cta_subtext": "New high-velocity repos before the rest of tech sees them. Fresh daily at 9am.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "An autonomous hacking agent just crossed 28k stars with 1,546 added today—and that's not even the wildest thing on this list.",
+    "repo_lines": [
+      "AI that generates playable 2D games from text prompts. No game dev skills required.",
+      "Cut through info overload: personalized news feed curated by AI, in real time.",
+      "WeChat desktop app that actually respects your privacy—now with agent automation.",
+      "Red teamers have a new weapon: fully autonomous penetration testing that learns.",
+      "GPU simulation at Python speed. Physics, robotics, ML training all massively faster."
+    ],
+    "closing_question": "Which one are you forking first—the game generator or the hacking agent?",
+    "tagline": "Five repos. Zero productivity today.",
+    "cta_headline": "Trending every morning, inbox.",
+    "cta_subtext": "New high-velocity repos before the rest of tech sees them. Fresh daily at 9am."
+  }
+}

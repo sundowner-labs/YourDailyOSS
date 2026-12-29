@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 10941,
+    "stars_today": 1492,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "full_name": "Thysrael/Horizon",
+    "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+    "language": "Python",
+    "stars": 22745,
+    "stars_today": 1853,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "full_name": "thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
+    "language": "Rust",
+    "stars": 3729,
+    "stars_today": 841,
+    "url": "https://github.com/thisnick/agent-wechat"
+  },
+  {
+    "full_name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 28384,
+    "stars_today": 1546,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "full_name": "NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "language": "Python",
+    "stars": 8732,
+    "stars_today": 680,
+    "url": "https://github.com/NVIDIA/warp"
+  }
+]
