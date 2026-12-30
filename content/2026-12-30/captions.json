@@ -1,0 +1,22 @@
+{
+  "mastodon": "2,508 stars in one day for an autonomous hacking agent—the red team is building AI that doesn't ask permission.\n\n• AI that generates playable 2D games from text. No asset packs, no friction, just pure creative output.\n• Watch an AI pentester work autonomously. This isn't theory—it's red team infrastructure at scale.\n• Your news feed, but with a brain. Cuts through the noise so you actually read what matters.\n• WeChat reimagined as open infrastructure. Desktop, CLI, API, and…",
+  "bluesky": "2,508 stars in one day for an autonomous hacking agent—the red team is building AI that doesn't ask permission.\nWhich one are you spinning up first—the game generator or the hacking agent?",
+  "tagline": "Five repos redefining what AI builders actually ship",
+  "cta_headline": "AI that actually ships",
+  "cta_subtext": "GitHub Trending daily—the repos too spicy for your manager's weekly recap.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "2,508 stars in one day for an autonomous hacking agent—the red team is building AI that doesn't ask permission.",
+    "repo_lines": [
+      "AI that generates playable 2D games from text. No asset packs, no friction, just pure creative output.",
+      "Watch an AI pentester work autonomously. This isn't theory—it's red team infrastructure at scale.",
+      "Your news feed, but with a brain. Cuts through the noise so you actually read what matters.",
+      "WeChat reimagined as open infrastructure. Desktop, CLI, API, and AI-native all at once.",
+      "Tell your GPU to make a game. Motion graphics. 3D worlds. All rendered as code you can ship."
+    ],
+    "closing_question": "Which one are you spinning up first—the game generator or the hacking agent?",
+    "tagline": "Five repos redefining what AI builders actually ship",
+    "cta_headline": "AI that actually ships",
+    "cta_subtext": "GitHub Trending daily—the repos too spicy for your manager's weekly recap."
+  }
+}
