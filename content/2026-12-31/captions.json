@@ -1,0 +1,22 @@
+{
+  "mastodon": "362,366 stars and counting—Matt Pocock just dropped his entire .agents directory and engineers are losing it.\n\n• Cursor's plugin ecosystem just got official. The spec is here, adoption starts now.\n• Turn a text prompt into playable 2D games. No artist required, browser-ready.\n• Real engineering skills, not tutorial nonsense. Straight from someone who actually ships.\n• Tokenizer-free TTS that clones voices across 100+ languages without breaking a sweat.\n• Your AI code review…",
+  "bluesky": "362,366 stars and counting—Matt Pocock just dropped his entire .agents directory and engineers are losing it.\nWhich one are you integrating into your workflow first?",
+  "tagline": "Five repos redefining what AI tooling can do",
+  "cta_headline": "Don't miss what ships tomorrow",
+  "cta_subtext": "GitHub Trending moves fast. Get the repos that matter before they hit saturation.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "362,366 stars and counting—Matt Pocock just dropped his entire .agents directory and engineers are losing it.",
+    "repo_lines": [
+      "Cursor's plugin ecosystem just got official. The spec is here, adoption starts now.",
+      "Turn a text prompt into playable 2D games. No artist required, browser-ready.",
+      "Real engineering skills, not tutorial nonsense. Straight from someone who actually ships.",
+      "Tokenizer-free TTS that clones voices across 100+ languages without breaking a sweat.",
+      "Your AI code review enforcer. Catches the slop before it makes you look bad."
+    ],
+    "closing_question": "Which one are you integrating into your workflow first?",
+    "tagline": "Five repos redefining what AI tooling can do",
+    "cta_headline": "Don't miss what ships tomorrow",
+    "cta_subtext": "GitHub Trending moves fast. Get the repos that matter before they hit saturation."
+  }
+}

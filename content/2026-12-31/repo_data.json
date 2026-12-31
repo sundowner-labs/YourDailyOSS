@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 32643,
+    "stars_today": 2574,
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 14756,
+    "stars_today": 2326,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "full_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 362366,
+    "stars_today": 1689,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "full_name": "OpenBMB/VoxCPM",
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "language": "Python",
+    "stars": 46690,
+    "stars_today": 495,
+    "url": "https://github.com/OpenBMB/VoxCPM"
+  },
+  {
+    "full_name": "pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "language": "Rust",
+    "stars": 133992,
+    "stars_today": 1065,
+    "url": "https://github.com/pbakaus/impeccable"
+  }
+]
