@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 15926,
+    "stars_today": 1260,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "full_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 363585,
+    "stars_today": 1489,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "full_name": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "language": "TypeScript",
+    "stars": 55992,
+    "stars_today": 207,
+    "url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "full_name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 90569,
+    "stars_today": 968,
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+    "full_name": "soxoj/maigret",
+    "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 30K websites",
+    "language": "Python",
+    "stars": 42924,
+    "stars_today": 152,
+    "url": "https://github.com/soxoj/maigret"
+  }
+]

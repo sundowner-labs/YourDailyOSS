@@ -1,0 +1,22 @@
+{
+  "mastodon": "A Shell script just crossed 363K stars by teaching real engineers what actually matters—and today's trending proves AI tooling is eating every layer of dev work.\n\n• Turn sketches into playable browser games with AI. The future of game dev just got weird.\n• Stop pretending you know ops. This is the cheat code actual engineers use.\n• Your security team is asleep. An AI pentester will find what they missed—in your code.\n• PDFs killing your pipeline? One tool converts the chaos…",
+  "bluesky": "A Shell script just crossed 363K stars by teaching real engineers what actually matters—and today's trending proves AI tooling is eating every layer of dev work.\nWhich one are you deploying first—the game maker, the pentester, or the doc converter?",
+  "tagline": "Five tools rewriting what engineers can actually ship.",
+  "cta_headline": "Trending hits your feed daily",
+  "cta_subtext": "Stay ahead of what's actually moving the needle in dev tooling, AI, and ops.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "A Shell script just crossed 363K stars by teaching real engineers what actually matters—and today's trending proves AI tooling is eating every layer of dev work.",
+    "repo_lines": [
+      "Turn sketches into playable browser games with AI. The future of game dev just got weird.",
+      "Stop pretending you know ops. This is the cheat code actual engineers use.",
+      "Your security team is asleep. An AI pentester will find what they missed—in your code.",
+      "PDFs killing your pipeline? One tool converts the chaos into LLM fuel.",
+      "Username → full dossier across 30K sites. OSINT just got dangerously easy."
+    ],
+    "closing_question": "Which one are you deploying first—the game maker, the pentester, or the doc converter?",
+    "tagline": "Five tools rewriting what engineers can actually ship.",
+    "cta_headline": "Trending hits your feed daily",
+    "cta_subtext": "Stay ahead of what's actually moving the needle in dev tooling, AI, and ops."
+  }
+}
