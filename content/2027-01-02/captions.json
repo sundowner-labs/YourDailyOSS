@@ -1,0 +1,22 @@
+{
+  "mastodon": "mattpocock's skills repo just hit 364k stars—that's the entire top 5 combined, and it's literally his personal agent playbook.\n\n• GPU unlocker that turns your RTX into a dev machine regardless of firmware locks.\n• The actual engineering toolkit people use when they say \"I know what I'm doing.\"\n• Web crawling infrastructure for AI agents that need to actually understand what they're reading.\n• Desktop app that merges SSH, VNC, and AI assistance into one native window—no Elect…",
+  "bluesky": "mattpocock's skills repo just hit 364k stars—that's the entire top 5 combined, and it's literally his personal agent playbook.\nWhich one are you building with first—infrastructure play or dev tool?",
+  "tagline": "Today's trending repos: all engineering, zero fluff.",
+  "cta_headline": "Trending daily before anyone else.",
+  "cta_subtext": "We ship the repos that actually ship—not the viral ones that disappear in a week.",
+  "_meta": {
+    "mode": "llm (claude-haiku-4-5-20251001)",
+    "hook": "mattpocock's skills repo just hit 364k stars—that's the entire top 5 combined, and it's literally his personal agent playbook.",
+    "repo_lines": [
+      "GPU unlocker that turns your RTX into a dev machine regardless of firmware locks.",
+      "The actual engineering toolkit people use when they say \"I know what I'm doing.\"",
+      "Web crawling infrastructure for AI agents that need to actually understand what they're reading.",
+      "Desktop app that merges SSH, VNC, and AI assistance into one native window—no Electron.",
+      "One-liner model finder that stops you wasting hours on hardware compatibility hell."
+    ],
+    "closing_question": "Which one are you building with first—infrastructure play or dev tool?",
+    "tagline": "Today's trending repos: all engineering, zero fluff.",
+    "cta_headline": "Trending daily before anyone else.",
+    "cta_subtext": "We ship the repos that actually ship—not the viral ones that disappear in a week."
+  }
+}

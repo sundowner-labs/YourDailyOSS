@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "language": "Rust",
+    "stars": 9575,
+    "stars_today": 1564,
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+  },
+  {
+    "full_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 364816,
+    "stars_today": 1051,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "full_name": "firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "language": "TypeScript",
+    "stars": 228332,
+    "stars_today": 909,
+    "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+    "full_name": "t8y2/motty",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "language": "Go",
+    "stars": 6903,
+    "stars_today": 124,
+    "url": "https://github.com/t8y2/motty"
+  },
+  {
+    "full_name": "AlexsJones/llmfit",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "language": "Rust",
+    "stars": 42469,
+    "stars_today": 45,
+    "url": "https://github.com/AlexsJones/llmfit"
+  }
+]
